@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<title>[Your Name] | Engineering Portfolio</title>
+<title> Hai Fu (Peter) Song | Engineering Portfolio</title>
 <style>
 :root{--bone:#F5F0E6;--bone2:#EFE9DC;--cream:#EDE5D3;--green:#1F3A2E;--text:#3A4A42;--muted:#5d6e66;--gold:#B89968;--gold-text:#7d6134;--rule:rgba(31,58,46,.18);
 --serif:'Source Serif 4',Georgia,serif;--mono:'JetBrains Mono','Courier New',monospace}
@@ -125,7 +125,7 @@ dialog img{display:block;max-width:100%;max-height:82vh;cursor:zoom-out}
         <div class="ph">Image 4</div>
       </div>
       <div class="body">
-        <p class="tag">Research Project</p>
+        <p class="tag">Academic Research Project</p>
         <h3>Hydrogen fuel life cycle analysis</h3>
         <p class="tools"><span>GREET [version]</span><span>Excel</span></p>
         <details>
@@ -224,16 +224,15 @@ dialog img{display:block;max-width:100%;max-height:82vh;cursor:zoom-out}
       </div>
       <div class="body">
         <p class="tag">Graduate project</p>
-        <h3>Stress analysis of a plane with a cavity</h3>
-        <p>[Loading case, and how the two methods compared.]</p>
+        <h3> Axisymmteric stress analysis of a plane with spherical cavity</h3>
         <p class="tools"><span>MATLAB</span><span>PrePoMax</span></p>
         <details>
           <summary>Project details</summary>
           <dl>
-            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
-            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
-            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
-            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+            <dt>Objective</dt><dd> Perform a load stress analysis on an axisymmetric domain containing a spherical cavity to evaluate displacements, stress distributions, and peak stress locations</dd>
+            <dt>My role</dt><dd> Configured geometry and loading parameters in MATLAB, generated a triangular mesh using MATLAB PDE Toolbox, implemented a linear axisymmetric FEA solver with Gauss quadrature, and validated results against PrePoMax and Timoshenko & Goodier</dd>
+            <dt>Method</dt><dd> Defined loading and planar geometry in MATLAB and meshed the rectangular and arc domain into triangular elements using MATLAB's PDE Toolbox. Assembled planar stiffness matrices and applied boundary conditions using linear axisymmetric continuum mechanics and Gauss point integration to solve for displacements and radial, axial, hoop, and shear stresses. Then benchmarked results against a corresponding PrePoMax model and Timoshenko & Goodier</dd>
+            <dt>Result</dt><dd> Built a working MATLAB axisymmetric FEA model accurately modelling displacements, multi-directional stresses, and high-stress regions around the spherical cavity, cross-checked against both PrePoMax and Timoshenko & Goodier</dd>
           </dl>
         </details>
       </div>
@@ -248,17 +247,17 @@ dialog img{display:block;max-width:100%;max-height:82vh;cursor:zoom-out}
         <div class="ph">Image 4</div>
       </div>
       <div class="body">
-        <p class="tag">Team project</p>
-        <h3>Energy system design and life cycle cost</h3>
+        <p class="tag"> Capstone Team project</p>
+        <h3>Hybrid microgrid system for remote northern community</h3>
         <p>[Batteries, greenhouses, turbines: the design question and your recommendation.]</p>
         <p class="tools"><span>3D CAD</span><span>Cost analysis</span><span>Energy design</span></p>
         <details>
           <summary>Project details</summary>
           <dl>
-            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
-            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
-            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
-            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+            <dt>Objectives</dt><dd> Develop a microgrid design for a remote northern community to reduce diesel reliance, lower emissions, and cut fuel and fly-in food transport costs over a 20-year lifespan</dd>
+            <dt>My role</dt><dd> Led energy storage evaluation and life-cycle/cost screening across storage options, researched LFP battery performance and emissions data, diagrammed the brute-force optimization workflow, and co-authored the final report and workshop materials</dd>
+            <dt>Method</dt><dd> Compiled site meteorological and load data, evaluated candidate generation and storage options (including LFP batteries, geothermal, molten salt, and pumped hydro) across capital, installation, maintenance, and life-cycle metrics (as well as commercial models of the chosen energy storage method), supported a team brute-force optimization of generation, storage, and excess energy use into a greenhouse, and built a process flow diagram for the model</dd>
+            <dt>Result</dt><dd> Resulting microgrid system , equipped with system of LFP batteries, wind turbines, expanded solar PV array, and greenhouse projected to reduce 15.3kt of CO2e emissions, 185,000L/yr of diesel usage, and an average of $1.41M CAD over 20 year project lifespan</dd>
           </dl>
         </details>
       </div>
