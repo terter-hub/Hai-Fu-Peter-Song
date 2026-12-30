@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Your Name] | Engineering Portfolio</title>
+<style>
+:root{--ink:#17262b;--muted:#556a70;--bg:#f6f8f7;--card:#fff;--line:#d9e2e0;--accent:#0f6b5c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+nav{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);padding:12px 20px;display:flex;flex-wrap:wrap;gap:8px 20px;z-index:1}
+a{color:var(--accent)}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem}
+header,section,footer{max-width:1040px;margin:0 auto;padding:48px 20px}
+section{scroll-margin-top:60px;border-top:1px solid var(--line)}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 8px}
+h2{margin:0 0 4px}
+h3{margin:2px 0 6px;line-height:1.3}
+.lead{font-size:1.2rem;color:var(--accent);margin:0 0 16px}
+.intro{color:var(--muted);margin-top:0;max-width:65ch}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:10px 20px;border-radius:6px;margin:8px 8px 0 0;font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:28px}
+.skills div{border-left:3px solid var(--accent);padding-left:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;align-items:start}
+.compact{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));font-size:.92rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ph,.card img{width:100%;aspect-ratio:16/9}
+.card img{display:block;object-fit:contain;background:#fff}
+.ph{display:flex;align-items:center;justify-content:center;background:#e6eeec;color:var(--muted);text-align:center;padding:12px;font-size:.9rem}
+.body{padding:16px}
+.tag{margin:0;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.tools span{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:0 10px;margin:0 6px 6px 0;font-size:.82rem}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+dt{font-weight:600;margin-top:8px}
+dd{margin:0}
+</style>
+</head>
+<body>
+<nav><a href="#top">[Your Name]</a><a href="#energy">Energy &amp; LCA</a><a href="#mechanical">Mechanical</a><a href="#civil">Civil CAD</a><a href="#contact">Contact</a></nav>
+<header id="top">
+  <h1>[Your Name]</h1>
+  <p class="lead">Environmental engineer moving into mechanical: energy, emissions and design</p>
+  <p class="intro">[Two or three sentences: your background, what you do well, and the role you want.]</p>
+  <a class="btn" href="resume.pdf">View resume</a><a class="btn" href="#energy">See projects</a>
+  <div class="skills">
+    <div><strong>Energy and carbon</strong><br>GREET, emissions reporting, life cycle and cost analysis</div>
+    <div><strong>Mechanical</strong><br>SolidWorks, MATLAB, PrePoMax, heat transfer, stress analysis</div>
+    <div><strong>Drawings and reporting</strong><br>AutoCAD, Civil 3D, Excel, technical reports</div>
+  </div>
+</header>
+<main>
+<section id="energy"><h2>Energy, emissions and LCA</h2><p class="intro">Carbon accounting, life cycle assessment and energy data.</p><div class="grid ">
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">General process graphic (no client material)</div>
+      <div class="body">
+        <p class="tag">Internship</p>
+        <h3>Emissions reporting at GHD</h3>
+        <p>[Describe your tasks and methods in general terms.]</p>
+        <p class="tools"><span>Emissions reporting</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">Emissions comparison chart</div>
+      <div class="body">
+        <p class="tag">Analysis</p>
+        <h3>Hydrogen fuel life cycle emissions</h3>
+        <p>[Which hydrogen pathways you compared and why.]</p>
+        <p class="tools"><span>GREET [version]</span><span>Excel</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">Revit model and LCA chart</div>
+      <div class="body">
+        <p class="tag">Self-directed</p>
+        <h3>Building material life cycle assessment</h3>
+        <p>[Which material options you compared in your building model.]</p>
+        <p class="tools"><span>Revit</span><span>One Click LCA</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">Dashboard screenshot</div>
+      <div class="body">
+        <p class="tag">Dashboard</p>
+        <h3>Heating loop monitoring</h3>
+        <p>[What the dashboard tracks. State that the data is simulated.]</p>
+        <p class="tools"><span>Power BI</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article></div></section>
+<section id="mechanical"><h2>Mechanical design and analysis</h2><p class="intro">Thermal, structural and energy system design.</p><div class="grid ">
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">Model and CFD plot</div>
+      <div class="body">
+        <p class="tag">Graduate project</p>
+        <h3>Heat exchanger design and optimization</h3>
+        <p>[Pressure and temperature drops, and what you optimized.]</p>
+        <p class="tools"><span>SolidWorks</span><span>MATLAB</span><span>Nodal analysis</span><span>CFD</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">Mesh and stress contour</div>
+      <div class="body">
+        <p class="tag">Graduate project</p>
+        <h3>Stress analysis of a plane with a cavity</h3>
+        <p>[Loading case, and how the two methods compared.]</p>
+        <p class="tools"><span>MATLAB</span><span>PrePoMax</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">System diagram or 3D model</div>
+      <div class="body">
+        <p class="tag">Team project</p>
+        <h3>Energy system design and life cycle cost</h3>
+        <p>[Batteries, greenhouses, turbines: the design question and your recommendation.]</p>
+        <p class="tools"><span>3D CAD</span><span>Cost analysis</span><span>Energy design</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">P&amp;ID drawing</div>
+      <div class="body">
+        <p class="tag">Self-directed</p>
+        <h3>Piping and instrumentation diagram</h3>
+        <p>[The heating loop, its equipment, valves and sensors.]</p>
+        <p class="tools"><span>AutoCAD</span><span>P&amp;ID</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article></div></section>
+<section id="civil"><h2>Civil CAD</h2><p class="intro">Drawing and design work for civil infrastructure.</p><div class="grid compact">
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">Plan and profile</div>
+      <div class="body">
+        <p class="tag">Civil CAD</p>
+        <h3>Roads</h3>
+        <p>[Scope of the drawings.]</p>
+        <p class="tools"><span>AutoCAD Civil 3D</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">Culvert drawing</div>
+      <div class="body">
+        <p class="tag">Civil CAD</p>
+        <h3>Culvert replacement</h3>
+        <p>[Scope of the drawings.]</p>
+        <p class="tools"><span>AutoCAD Civil 3D</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <!-- IMAGE: replace the div below with <img src="your-file.png" alt="describe the image"> -->
+      <div class="ph">Section and stress results</div>
+      <div class="body">
+        <p class="tag">Civil CAD</p>
+        <h3>Dam foundation / retaining wall</h3>
+        <p>[What was analyzed and the load cases.]</p>
+        <p class="tools"><span>AutoCAD</span><span>Stress analysis</span></p>
+        <details>
+          <summary>Project details</summary>
+          <dl>
+            <dt>Problem</dt><dd>[What needed solving, and for whom]</dd>
+            <dt>My role</dt><dd>[Your tasks, team size, what you coordinated]</dd>
+            <dt>Method</dt><dd>[Key assumptions, steps and checks]</dd>
+            <dt>Result</dt><dd>[One or two numbers or outcomes, with units]</dd>
+          </dl>
+        </details>
+      </div>
+    </article></div></section>
+</main>
+<footer id="contact">
+  <h2>Contact</h2>
+  <p><a href="mailto:you@example.com">you@example.com</a> · <a href="https://www.linkedin.com/">LinkedIn</a></p>
+</footer>
+</body>
+</html>
