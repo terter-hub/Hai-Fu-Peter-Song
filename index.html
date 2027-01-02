@@ -324,7 +324,7 @@ dialog .cap{margin:10px 4px 0;font-style:italic;text-align:center;color:var(--te
 <script>
 var z=document.getElementById("zoom");
 document.addEventListener("click",function(e){
-  if(e.target.matches(".shots img")){var i=z.querySelector("img");i.alt=e.target.alt;z.querySelector(".cap").textContent=e.target.alt;z.showModal()}
+  if(e.target.matches(".shots img")){var i=z.querySelector("img");i.src=e.target.src;i.alt=e.target.alt;z.querySelector(".cap").textContent=e.target.alt;z.showModal()}
   else if(z.open)z.close()
 });
 
